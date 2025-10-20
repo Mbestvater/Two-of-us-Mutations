@@ -1,0 +1,42 @@
+"twoofusl4d1"
+{
+	"base"		"coop"
+	"maxplayers"    "2"
+	"DisplayTitle"			"Two of us (L4D1 Ruleset)"
+	"Description"			"You and a friend in the apocalypse, Old school style.
+
+This version uses the L4D1 Ruleset, Hordes and Specials do not spawn from behind most of the time, pistols while incapped don't have as much inaccuracy."
+	"ShortDescription"		"Two survivors versus the world, Old school style."
+	"Author"	"Patchouli Knowledge"
+	"Image"		"vgui/Two_of_us_l4d1"
+
+	convar
+	{
+		ammo_smg_max 480
+		ammo_shotgun_max 128
+		ammo_autoshotgun_max 128
+		mounted_gun_cooldown_time 20
+		mounted_gun_overheat_penalty_time 20
+		mounted_gun_overheat_time 20
+		sv_infected_ceda_vomitjar_probability 0
+		sv_infected_police_tonfa_probability 0
+		sv_infected_riot_control_tonfa_probability 0
+		z_female_boomer_spawn_chance 100
+		z_gun_swing_coop_max_penalty 999999999
+		z_gun_swing_coop_min_penalty 999999999
+		survivor_incapacitated_accuracy_penalty 0.1
+		survivor_limit 2
+		z_charger_limit 0
+		z_jockey_limit 0
+		z_tank_autoshotgun_dmg_scale 0.75
+		z_spawn_mobs_behind_chance 100
+		z_common_limit 23
+		z_mob_spawn_min_interval_normal 120
+		z_mob_spawn_min_interval_hard 120
+		z_mob_spawn_min_interval_expert 120
+		z_mob_spawn_max_interval_normal 240
+		z_mob_spawn_max_interval_hard  240
+		z_mob_spawn_max_interval_expert 240
+	}
+
+}

@@ -1,0 +1,29 @@
+"twoofus"
+{
+	"base"		"coop"
+	"maxplayers"    "2"
+	"DisplayTitle"			"Two of us"
+	"Description"			"You and a friend in the apocalypse, watch each others’ backs and stick together because if one of you dies, you probably won’t make it.
+
+The Jockey and Charger are removed, Hordes and Specials do not spawn from behind most of the time, there is more break time between Hordes, cleared areas aren't repopulated regardless of difficulty, there is only one pinning infected at a time, pistols while incapped don't have as much inaccuracy."
+	"ShortDescription"		"Two survivors versus the world."
+	"Author"	"Patchouli Knowledge"
+	"Image"		"vgui/Two_of_us"
+
+	convar
+	{
+		survivor_incapacitated_accuracy_penalty 0.1
+		survivor_limit 2
+		z_charger_limit 0
+		z_jockey_limit 0
+		z_spawn_mobs_behind_chance 100
+		z_common_limit 23
+		z_mob_spawn_min_interval_normal 120
+		z_mob_spawn_min_interval_hard 120
+		z_mob_spawn_min_interval_expert 120
+		z_mob_spawn_max_interval_normal 240
+		z_mob_spawn_max_interval_hard  240
+		z_mob_spawn_max_interval_expert 240
+	}
+
+}
